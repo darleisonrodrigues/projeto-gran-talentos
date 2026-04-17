@@ -125,10 +125,10 @@ const Index = () => {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                <Button size="lg" className="bg-brand-red-500 hover:bg-brand-red-600 cursor-default">
-                  <Search className="mr-2 h-5 w-5" />
-                  Explorar Talentos
-                </Button>
+                <Button size="lg" className="bg-blue-500 hover:bg-blue-600 cursor-pointer">
+  <Search className="mr-2 h-5 w-5" />
+  Explorar Talentos
+</Button>
                 <Button size="lg" variant="outline" className="border-brand-navy-500 text-brand-navy-700 hover:bg-brand-navy-50">
                   <Play className="mr-2 h-5 w-5" />
                   Ver Demonstração
